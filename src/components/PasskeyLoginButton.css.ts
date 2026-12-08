@@ -2,7 +2,7 @@ import { style } from "@vanilla-extract/css";
 
 const orTextStyles = style({
     textAlign: "center",
-    margin: "0 auto",
+    margin: "1em auto",
     color: "var(--color-text-secondary)",
     fontSize: "0.8em",
     position: "relative",
@@ -31,7 +31,12 @@ const orTextStyles = style({
 });
 
 const buttonStyles = style({
-    width: "100%"
+    width: "100%",
+    justifyContent: "center"
 });
 
-export { orTextStyles, buttonStyles };
+const iconStyles = style({
+    marginRight: "0.5em"
+});
+
+export { orTextStyles, buttonStyles, iconStyles };

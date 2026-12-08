@@ -1,12 +1,17 @@
 import { style } from "@vanilla-extract/css";
 
+const addPasskeyButtonStyles = style({
+    width: "fit-content"
+});
+
 const registerFormStyles = style({
-    marginBlock: "calc(var(--base) / 2)"
+    marginBlock: "0.5em"
 });
 
 const registerButtonContainerStyles = style({
     display: "flex",
-    gap: "calc(var(--base) * 0.5)"
+    gap: "0.5em",
+    marginBlock: "1em"
 });
 
-export { registerFormStyles, registerButtonContainerStyles };
+export { addPasskeyButtonStyles, registerFormStyles, registerButtonContainerStyles };
