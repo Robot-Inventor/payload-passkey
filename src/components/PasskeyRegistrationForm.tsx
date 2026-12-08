@@ -1,7 +1,11 @@
 import { Button, TextInput, toast, useTranslation } from "@payloadcms/ui";
 import { type ChangeEvent, type ReactNode, useState } from "react";
 import type { CustomTranslationsKeys, CustomTranslationsObject } from "../i18n/customTranslations";
-import { registerButtonContainerStyles, registerFormStyles } from "./PasskeyRegistrationForm.css";
+import {
+    addPasskeyButtonStyles,
+    registerButtonContainerStyles,
+    registerFormStyles
+} from "./PasskeyRegistrationForm.css";
 import { PlusIcon } from "@payloadcms/ui/icons/Plus";
 import { isStepUpRequired } from "../utils/isStepUpRequired";
 import { useBetterAuthClient } from "../auth/client";
@@ -68,6 +72,7 @@ const PasskeyRegistrationForm = ({ onStepUpRequired, onRegistrationSuccess }: Re
                     onClick={() => {
                         setShowRegistrationForm(true);
                     }}
+                    className={addPasskeyButtonStyles}
                 >
                     {translate("passkeyPlugin:managementClient:addPasskey")}
                 </Button>

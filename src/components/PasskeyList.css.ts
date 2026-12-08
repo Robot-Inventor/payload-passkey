@@ -4,7 +4,7 @@ const passkeyItemStyles = style({
     display: "grid",
     gridTemplateColumns: "1fr auto",
     gridTemplateRows: "auto auto auto",
-    marginBottom: "var(--base)",
+    marginBottom: "1em",
     alignItems: "center"
 });
 

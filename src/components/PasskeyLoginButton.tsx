@@ -3,7 +3,7 @@
 import { Button, toast, useAuth, useConfig, useRouter, useSearchParams, useTranslation } from "@payloadcms/ui";
 import type { CustomTranslationsKeys, CustomTranslationsObject } from "../i18n/customTranslations";
 import { type ReactNode, useCallback, useEffect } from "react";
-import { buttonStyles, orTextStyles } from "./PasskeyLoginButton.css";
+import { buttonStyles, iconStyles, orTextStyles } from "./PasskeyLoginButton.css";
 import { PasskeyIcon } from "./PasskeyIcon";
 import { getSafeRedirect } from "payload/shared";
 import { useBetterAuthClient } from "../auth/client";
@@ -89,7 +89,7 @@ const PasskeyLoginButton = ({ enablePasskeyAutofill }: PasskeyLoginButtonProps):
             <div className={orTextStyles}>{translate("passkeyPlugin:loginButton:or")}</div>
             <Button
                 className={buttonStyles}
-                icon=<PasskeyIcon />
+                icon=<PasskeyIcon className={iconStyles} />
                 iconPosition="left"
                 onClick={() => {
                     void handleClick();

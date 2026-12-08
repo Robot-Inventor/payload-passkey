@@ -1,17 +1,22 @@
 import type { ReactNode } from "react";
 
-const PasskeyIcon = (): ReactNode => (
+interface PasskeyIconProps {
+    className?: string | undefined;
+}
+
+const PasskeyIcon = ({ className }: PasskeyIconProps): ReactNode => (
     // https://github.com/lucide-icons/lucide/blob/de9b2d39b7ec080991717019acdc8b49caf91a22/icons/user-key.svg
     <svg
         xmlns="http://www.w3.org/2000/svg"
-        width="24"
-        height="24"
+        width="16"
+        height="16"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
+        className={className}
     >
         <path d="M20 11v6" />
         <path d="M20 13h2" />
