@@ -1,5 +1,13 @@
 # payload-passkey
 
+## 4.0.0-next.1
+
+### Patch Changes
+
+- [#294](https://github.com/Robot-Inventor/payload-passkey/pull/294) [`b8591cd`](https://github.com/Robot-Inventor/payload-passkey/commit/b8591cd2e655cbaf4053559126862273e67e6e08) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update better-auth monorepo to ^1.7.28 (payload-4)
+
+- [#315](https://github.com/Robot-Inventor/payload-passkey/pull/315) [`46df87f`](https://github.com/Robot-Inventor/payload-passkey/commit/46df87ff2c69dc70123adca82cb5e5b8eab019cf) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: adjust spacing and icon layout
+
 ## 4.0.0-next.0
 
 ### Major Changes
