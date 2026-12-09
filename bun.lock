@@ -6,7 +6,7 @@
       "name": "payload-passkey",
       "dependencies": {
         "@better-auth/passkey": "^1.7.30",
-        "@delmaredigital/payload-better-auth": "^0.14.2",
+        "@delmaredigital/payload-better-auth": "^0.14.3",
         "better-auth": "^1.7.30",
       },
       "devDependencies": {
@@ -148,7 +148,7 @@
 
     "@date-fns/tz": ["@date-fns/tz@1.2.0", "", {}, "sha512-LBrd7MiJZ9McsOgxqWX7AaxrDjcFVjWH/tIKJd7pnR7McaslGYOP1QmmiBXdJH/H/yLCT+rcQ7FaPBUxRGUtrg=="],
 
-    "@delmaredigital/payload-better-auth": ["@delmaredigital/payload-better-auth@0.14.2", "", { "dependencies": { "drizzle-orm": "0.45.2", "qrcode.react": "^4.2.0" }, "peerDependencies": { "@better-auth/api-key": ">=1.7.7 <2", "@better-auth/passkey": ">=1.7.7 <2", "@payloadcms/next": ">=3.90.0 <4", "@payloadcms/ui": ">=3.90.0 <4", "better-auth": ">=1.7.7 <2", "next": ">=16.4.1 <17", "payload": ">=3.90.0 <4", "react": ">=19.2.1 <20" }, "optionalPeers": ["@better-auth/api-key", "@better-auth/passkey"] }, "sha512-6ii34c3mP5JOuFBK71SGBtxl+M9AnPSQlKEojtiqEBZobfA9NTg/GVQSXb8+GuOZp6cPv+PckwJYFpOMEOpLuA=="],
+    "@delmaredigital/payload-better-auth": ["@delmaredigital/payload-better-auth@0.14.3", "", { "dependencies": { "drizzle-orm": "0.45.2", "qrcode.react": "^4.2.0" }, "peerDependencies": { "@better-auth/api-key": ">=1.7.7 <2", "@better-auth/passkey": ">=1.7.7 <2", "@payloadcms/next": ">=3.90.0 <4", "@payloadcms/ui": ">=3.90.0 <4", "better-auth": ">=1.7.7 <2", "next": ">=16.4.1 <17", "payload": ">=3.90.0 <4", "react": ">=19.2.1 <20" }, "optionalPeers": ["@better-auth/api-key", "@better-auth/passkey"] }, "sha512-K909Cc4FQ+yiBXvtwkyV95l16/o2fX1xp4VAS93X7Z5MhuKYsx0CXHx1Xz3t5xu1/zn156bDi7OBSbRRXd3plA=="],
 
     "@dnd-kit/accessibility": ["@dnd-kit/accessibility@3.1.1", "", { "dependencies": { "tslib": "^2.0.0" }, "peerDependencies": { "react": ">=16.8.0" } }, "sha512-2P+YgaXF+gRsIihwwY1gCsQSYnu9Zyj2py8kY5fFvUM1qm2WA2u639R6YNVfU4GWr+ZM5mqEsfHZZLoRONbemw=="],
 
