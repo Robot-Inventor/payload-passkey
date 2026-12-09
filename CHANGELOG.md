@@ -1,5 +1,13 @@
 # payload-passkey
 
+## 3.0.3
+
+### Patch Changes
+
+- [#324](https://github.com/Robot-Inventor/payload-passkey/pull/324) [`10f8cab`](https://github.com/Robot-Inventor/payload-passkey/commit/10f8cab26ba0be2578e596476c423dbe25decc4e) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency @delmaredigital/payload-better-auth to ^0.14.3 (main)
+
+- [#326](https://github.com/Robot-Inventor/payload-passkey/pull/326) [`3d0fdff`](https://github.com/Robot-Inventor/payload-passkey/commit/3d0fdff89456471436ade1ac9a9035e283cbf962) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update better-auth monorepo to ^1.7.30 (main)
+
 ## 3.0.2
 
 ### Patch Changes
