@@ -1,5 +1,13 @@
 # payload-passkey
 
+## 4.0.0-next.2
+
+### Patch Changes
+
+- [#335](https://github.com/Robot-Inventor/payload-passkey/pull/335) [`914dd92`](https://github.com/Robot-Inventor/payload-passkey/commit/914dd9260567cf30c7f6b7f0e9a6dbe2b78e9a8b) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update better-auth monorepo to ^1.7.30 (payload-4)
+
+- [#336](https://github.com/Robot-Inventor/payload-passkey/pull/336) [`da340cc`](https://github.com/Robot-Inventor/payload-passkey/commit/da340ccc65ae09b7be8ac17c08928f1f73466dc3) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency @delmaredigital/payload-better-auth to ^0.40.0-next.3 (payload-4)
+
 ## 4.0.0-next.1
 
 ### Patch Changes
