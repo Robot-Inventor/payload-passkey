@@ -1,6 +1,6 @@
 {
   "name": "payload-passkey",
-  "version": "4.0.0-next.1",
+  "version": "4.0.0-next.2",
   "description": "Add passkey support to Payload CMS.",
   "keywords": [
     "passkey",
