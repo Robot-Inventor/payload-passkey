@@ -1,5 +1,15 @@
 # payload-passkey
 
+## 4.0.0-next.3
+
+### Patch Changes
+
+- [#353](https://github.com/Robot-Inventor/payload-passkey/pull/353) [`59cdc27`](https://github.com/Robot-Inventor/payload-passkey/commit/59cdc27ae3c3ba63691c32b1875f0587efe373fa) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - fix: update `peerDependencies` requirements for Payload 4 beta.13 and React 19.3.1
+
+    If upgrading from Payload beta.8 or earlier, please create and apply the migration.
+
+- [#348](https://github.com/Robot-Inventor/payload-passkey/pull/348) [`fba9d31`](https://github.com/Robot-Inventor/payload-passkey/commit/fba9d3113315d7f274cd6671eb8f1ecaf0b0d29a) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency @delmaredigital/payload-better-auth to ^0.40.0-next.5 (payload-4)
+
 ## 4.0.0-next.2
 
 ### Patch Changes

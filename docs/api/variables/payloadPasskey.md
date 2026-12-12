@@ -1,4 +1,4 @@
-[**payload-passkey v4.0.0-next.2**](../README.md)
+[**payload-passkey v4.0.0-next.3**](../README.md)
 
 ***
 
@@ -8,4 +8,4 @@
 
 > `const` **payloadPasskey**: [`PayloadPasskeyPlugin`](../type-aliases/PayloadPasskeyPlugin.md)
 
-Defined in: [index.ts:163](https://github.com/Robot-Inventor/payload-passkey/blob/da340ccc65ae09b7be8ac17c08928f1f73466dc3/src/index.ts#L163)
+Defined in: [index.ts:163](https://github.com/Robot-Inventor/payload-passkey/blob/59cdc27ae3c3ba63691c32b1875f0587efe373fa/src/index.ts#L163)
