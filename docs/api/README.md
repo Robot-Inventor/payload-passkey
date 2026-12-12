@@ -1,8 +1,8 @@
-**payload-passkey v3.0.3**
+**payload-passkey v3.0.4**
 
 ***
 
-# payload-passkey v3.0.3
+# payload-passkey v3.0.4
 
 ## Type Aliases
 
