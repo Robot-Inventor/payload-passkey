@@ -12,8 +12,8 @@
       "devDependencies": {
         "@changesets/changelog-github": "^2.0.1",
         "@changesets/cli": "^3.2.0",
-        "@payloadcms/translations": "4.0.0-beta.14",
-        "@payloadcms/ui": "4.0.0-beta.14",
+        "@payloadcms/translations": "4.0.0-beta.15",
+        "@payloadcms/ui": "4.0.0-beta.15",
         "@robot-inventor/oxlint-config": "^2.2.2",
         "@robot-inventor/tsconfig-base": "^7.2.0",
         "@testing-library/react": "^16.3.3",
@@ -27,7 +27,7 @@
         "oxc-transform-react": "^0.163.0",
         "oxfmt": "^0.83.0",
         "oxlint": "^1.98.0",
-        "payload": "4.0.0-beta.14",
+        "payload": "4.0.0-beta.15",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "tsdown": "^0.23.10",
@@ -536,9 +536,9 @@
 
     "@oxlint/plugins": ["@oxlint/plugins@1.98.0", "", {}, "sha512-yOZ4Fq7szYty3KwAYADr66WhT27kwK41U26WgV08pWkp27WZFtdjuwJSzzgp5bTmSQe/q9DA1MU0W+j+KbXtZw=="],
 
-    "@payloadcms/translations": ["@payloadcms/translations@4.0.0-beta.14", "", { "dependencies": { "date-fns": "4.4.0" } }, "sha512-JKEFWmZWu04PADmWrxfg2DFZdFEfvG1qIVVqZsW0RUbayGJ5bo5nBNqgABYLzD2iQvgcCvGL/j9kbYSNErfoDw=="],
+    "@payloadcms/translations": ["@payloadcms/translations@4.0.0-beta.15", "", { "dependencies": { "date-fns": "4.4.0" } }, "sha512-Wb/dC7Qjrkd5a346kJ0AUKzkan/1TuBkOKFzZBsMzY20qv2Zkll50WCPvhsCaDqwmWcUiDf9WW4ABshUkp0l7A=="],
 
-    "@payloadcms/ui": ["@payloadcms/ui@4.0.0-beta.14", "", { "dependencies": { "@date-fns/tz": "1.2.0", "@dnd-kit/core": "6.3.1", "@dnd-kit/modifiers": "9.0.0", "@dnd-kit/sortable": "10.0.0", "@dnd-kit/utilities": "3.2.2", "@faceless-ui/modal": "3.0.2", "@faceless-ui/scroll-info": "2.0.0", "@faceless-ui/window-info": "3.0.1", "@floating-ui/dom": "1.7.6", "@monaco-editor/react": "4.7.0", "@payloadcms/translations": "4.0.0-beta.14", "@swc/helpers": ">=0.5.17", "date-fns": "4.4.0", "dequal": "2.0.3", "dom-accessibility-api": "0.5.16", "md5": "2.3.0", "object-to-formdata": "4.5.1", "path-to-regexp": "6.3.0", "qs-esm": "8.0.1", "react-datepicker": "9.1.0", "react-image-crop": "10.1.8", "react-select": "5.9.0", "scheduler": "0.25.0", "sonner": "^1.7.2", "ts-essentials": "10.0.3", "use-context-selector": "2.0.0", "uuid": "14.0.0" }, "peerDependencies": { "payload": "4.0.0-beta.14", "react": "^19.3.1", "react-dom": "^19.3.1" } }, "sha512-5YeFrnFTo4g3cG8ZSigOANQe4wuWhQCK6VYqQHiTZMkZVBuMEY0PaLu/dOJ5+wdwiA7Wb97ofP/g8OuqccaNTA=="],
+    "@payloadcms/ui": ["@payloadcms/ui@4.0.0-beta.15", "", { "dependencies": { "@date-fns/tz": "1.2.0", "@dnd-kit/core": "6.3.1", "@dnd-kit/modifiers": "9.0.0", "@dnd-kit/sortable": "10.0.0", "@dnd-kit/utilities": "3.2.2", "@faceless-ui/modal": "3.0.2", "@faceless-ui/scroll-info": "2.0.0", "@faceless-ui/window-info": "3.0.1", "@floating-ui/dom": "1.7.6", "@monaco-editor/react": "4.7.0", "@payloadcms/translations": "4.0.0-beta.15", "@swc/helpers": ">=0.5.17", "date-fns": "4.4.0", "dequal": "2.0.3", "dom-accessibility-api": "0.5.16", "md5": "2.3.0", "object-to-formdata": "4.5.1", "path-to-regexp": "6.3.0", "qs-esm": "8.0.1", "react-datepicker": "9.1.0", "react-image-crop": "10.1.8", "react-select": "5.9.0", "scheduler": "0.25.0", "sonner": "^1.7.2", "ts-essentials": "10.0.3", "use-context-selector": "2.0.0", "uuid": "14.0.0" }, "peerDependencies": { "payload": "4.0.0-beta.15", "react": "^19.3.1", "react-dom": "^19.3.1" } }, "sha512-Et/bqFZ2zyXZ7y24XdSYcM/02iKjdt4Lyba70xUdDHNmBBHW0IvmYeR9qQFfgrkN68D70Dj2MfWGMykGjLHyTA=="],
 
     "@peculiar/asn1-android": ["@peculiar/asn1-android@2.11.1", "", { "dependencies": { "@peculiar/asn1-schema": "^2.11.1", "asn1js": "^3.0.10", "tslib": "^2.8.1" } }, "sha512-AuUBRDNdWrgtnuJGXARa0Xdtq6OAD8GqezDQz6Qka7kyynMo9fzkcrtpBEHuX984uEB570BrhMZfJfkUDfpQfw=="],
 
@@ -1428,7 +1428,7 @@
 
     "pathe": ["pathe@2.0.3", "", {}, "sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w=="],
 
-    "payload": ["payload@4.0.0-beta.14", "", { "dependencies": { "@next/env": "16.5.0", "@payloadcms/translations": "4.0.0-beta.14", "@standard-schema/spec": "1.1.0", "@types/busboy": "1.5.4", "busboy": "^1.6.0", "ci-info": "4.4.0", "commander": "15.0.0", "console-table-printer": "2.15.0", "croner": "10.0.1", "dataloader": "2.2.3", "dotenv": "16.4.5", "dotenv-expand": "11.0.6", "file-type": "22.0.1", "get-tsconfig": "4.14.0", "image-dimensions": "2.5.1", "ipaddr.js": "2.3.0", "jose": "6.2.12", "json-schema-to-typescript": "15.0.3", "path-to-regexp": "6.3.0", "pino": "10.3.1", "pino-pretty": "13.1.3", "pluralize": "8.0.0", "qs-esm": "8.0.1", "range-parser": "1.2.1", "sanitize-filename": "1.6.4", "sax": "1.6.1", "ts-essentials": "10.0.3", "tsx": "4.23.15", "undici": "7.30.1", "uuid": "14.0.0", "ws": "^8.16.0", "zod": "^4.6.0" }, "peerDependencies": { "graphql": "^16.8.1" }, "bin": { "payload": "bin.js" } }, "sha512-fFQMPBwQ5TR7Jl+aTZzcbJzCwsQcu1De/X0/JOFsXGJ8JMihDkhtbJSXfuAl//iIrqhboOkiWx6S0DSdgFo2lA=="],
+    "payload": ["payload@4.0.0-beta.15", "", { "dependencies": { "@next/env": "16.5.0", "@payloadcms/translations": "4.0.0-beta.15", "@standard-schema/spec": "1.1.0", "@types/busboy": "1.5.4", "busboy": "^1.6.0", "ci-info": "4.4.0", "commander": "15.0.0", "console-table-printer": "2.15.0", "croner": "10.0.1", "dataloader": "2.2.3", "dotenv": "16.4.5", "dotenv-expand": "11.0.6", "file-type": "22.0.1", "get-tsconfig": "4.14.0", "image-dimensions": "2.5.1", "ipaddr.js": "2.3.0", "jose": "6.2.12", "json-schema-to-typescript": "15.0.3", "path-to-regexp": "6.3.0", "pino": "10.3.1", "pino-pretty": "13.1.3", "pluralize": "8.0.0", "qs-esm": "8.0.1", "range-parser": "1.2.1", "sanitize-filename": "1.6.4", "sax": "1.6.1", "ts-essentials": "10.0.3", "tsx": "4.23.15", "undici": "7.30.1", "uuid": "14.0.0", "ws": "^8.16.0", "zod": "^4.6.0" }, "peerDependencies": { "graphql": "^16.8.1" }, "bin": { "payload": "bin.js" } }, "sha512-5Kz22LYn76l4KURYKB1oFnaveogUeDjOmNAyImmuQUGGAScZn0oN/rdHc29wlUtBrD/IL27zZs8cJJIDHQh5eA=="],
 
     "picocolors": ["picocolors@1.1.1", "", {}, "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="],
 
