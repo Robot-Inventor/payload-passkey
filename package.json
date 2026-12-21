@@ -56,9 +56,9 @@
     "ci:publish": "bun run build && changeset publish"
   },
   "dependencies": {
-    "@better-auth/passkey": "^1.7.30",
+    "@better-auth/passkey": "^1.7.31",
     "@delmaredigital/payload-better-auth": "^0.40.0-next.7",
-    "better-auth": "^1.7.30"
+    "better-auth": "^1.7.31"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.1",
