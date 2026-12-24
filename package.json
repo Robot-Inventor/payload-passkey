@@ -76,7 +76,7 @@
     "knip": "^6.56.2",
     "linkedom": "^0.18.15",
     "oxc-transform-react": "^0.164.0",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
     "payload": "4.0.0-beta.15",
     "react": "^19.3.1",
