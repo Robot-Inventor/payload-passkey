@@ -57,7 +57,7 @@
   },
   "dependencies": {
     "@better-auth/passkey": "^1.7.32",
-    "@delmaredigital/payload-better-auth": "^0.40.0-next.7",
+    "@delmaredigital/payload-better-auth": "^0.40.0",
     "better-auth": "^1.7.32"
   },
   "devDependencies": {
@@ -87,9 +87,9 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "@payloadcms/translations": ">=4.0.0-beta.13 <4.0.0-canary.0 || >=4.0.0-rc.0 <5",
-    "@payloadcms/ui": ">=4.0.0-beta.13 <4.0.0-canary.0 || >=4.0.0-rc.0 <5",
-    "payload": ">=4.0.0-beta.13 <4.0.0-canary.0 || >=4.0.0-rc.0 <5",
+    "@payloadcms/translations": ">=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5",
+    "@payloadcms/ui": ">=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5",
+    "payload": ">=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5",
     "react": ">=19.3.1 <20"
   }
 }

@@ -77,6 +77,40 @@ npm run payload migrate:create
 npm run payload migrate
 ```
 
+### Securing the users collection
+
+Payload opens every operation without an access rule to all signed-in users. If your `users` collection has no rules, a signed-in user can change their own role and manage other users. Define access rules with the helpers it exports:
+
+```ts
+// payload.config.ts
+import { buildConfig } from "payload";
+import { canUpdateOwnFields, isAdmin, isAdminOrSelf } from "@delmaredigital/payload-better-auth";
+import { payloadPasskey } from "payload-passkey";
+
+const config = buildConfig({
+    collections: [
+        {
+            slug: "users",
+            auth: true,
+            access: {
+                read: isAdminOrSelf(),
+                create: isAdmin(),
+                update: canUpdateOwnFields({ allowedFields: ["name", "image"] }),
+                delete: isAdmin()
+            },
+            fields: [...]
+        }
+    ],
+    plugins: [
+        payloadPasskey({
+            // ...
+        })
+    ]
+});
+```
+
+Creating the first user is not blocked by these rules: Payload's "Create first user" screen bypasses collection access rules, and `firstUserAdmin` promotes that user to an administrator. See the [upstream quick start](https://plugins.delmaredigital.com/docs/better-auth/quick-start#step-2-users-collection) for all available helpers and more complete examples.
+
 ### Using with Payload TOTP
 
 This plugin can also be used alongside Payload TOTP.
