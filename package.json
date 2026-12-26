@@ -57,7 +57,7 @@
   },
   "dependencies": {
     "@better-auth/passkey": "^1.7.31",
-    "@delmaredigital/payload-better-auth": "^0.40.0-next.7",
+    "@delmaredigital/payload-better-auth": "^0.40.0",
     "better-auth": "^1.7.31"
   },
   "devDependencies": {
