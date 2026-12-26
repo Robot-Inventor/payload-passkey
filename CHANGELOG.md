@@ -1,5 +1,15 @@
 # payload-passkey
 
+## 4.0.0-next.6
+
+### Patch Changes
+
+- [#405](https://github.com/Robot-Inventor/payload-passkey/pull/405) [`f75ffda`](https://github.com/Robot-Inventor/payload-passkey/commit/f75ffdaecc85a5bbfd56d87e5562b8fb98269ac0) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update better-auth monorepo to ^1.7.32 (payload-4)
+
+- [#406](https://github.com/Robot-Inventor/payload-passkey/pull/406) [`aae7e0e`](https://github.com/Robot-Inventor/payload-passkey/commit/aae7e0ec43c083ded2bd4de035b3abd384ba6fd4) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency @delmaredigital/payload-better-auth to ^0.40.0 (payload-4)
+
+    Payload 4 beta.13 and beta.14 are no longer supported because the updated dependency requires beta.15 or later. Users of sites without access rules on their `users` collection will see a new startup warning; define rules with the helpers the dependency exports, such as `isAdmin()`.
+
 ## 4.0.0-next.5
 
 ### Patch Changes
