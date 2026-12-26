@@ -1,5 +1,11 @@
 # payload-passkey
 
+## 3.0.7
+
+### Patch Changes
+
+- [#400](https://github.com/Robot-Inventor/payload-passkey/pull/400) [`478ea22`](https://github.com/Robot-Inventor/payload-passkey/commit/478ea22e2fb9fc691b4d2d86ec86b7226d62edb8) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update better-auth monorepo to ^1.7.32 (main)
+
 ## 3.0.6
 
 ### Patch Changes
