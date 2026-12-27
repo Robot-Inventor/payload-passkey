@@ -1,4 +1,4 @@
-[**payload-passkey v4.0.0-next.6**](../README.md)
+[**payload-passkey v4.0.0-next.7**](../README.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **PayloadPasskeyPlugin** = \<`TModelName`\>(`options`) => `Plugin`
 
-Defined in: [types.ts:127](https://github.com/Robot-Inventor/payload-passkey/blob/aae7e0ec43c083ded2bd4de035b3abd384ba6fd4/src/types.ts#L127)
+Defined in: [types.ts:127](https://github.com/Robot-Inventor/payload-passkey/blob/4a139c83b3722630134ffa469e55476c9387ee26/src/types.ts#L127)
 
 ## Type Parameters
 
