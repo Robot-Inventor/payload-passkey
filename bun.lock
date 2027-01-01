@@ -6,7 +6,7 @@
       "name": "payload-passkey",
       "dependencies": {
         "@better-auth/passkey": "^1.7.32",
-        "@delmaredigital/payload-better-auth": "^0.41.0",
+        "@delmaredigital/payload-better-auth": "^0.41.1",
         "better-auth": "^1.7.32",
       },
       "devDependencies": {
@@ -150,7 +150,7 @@
 
     "@date-fns/tz": ["@date-fns/tz@1.2.0", "", {}, "sha512-LBrd7MiJZ9McsOgxqWX7AaxrDjcFVjWH/tIKJd7pnR7McaslGYOP1QmmiBXdJH/H/yLCT+rcQ7FaPBUxRGUtrg=="],
 
-    "@delmaredigital/payload-better-auth": ["@delmaredigital/payload-better-auth@0.41.0", "", { "dependencies": { "drizzle-orm": "0.45.2", "qrcode.react": "^4.2.0" }, "peerDependencies": { "@better-auth/api-key": ">=1.7.7 <2", "@better-auth/passkey": ">=1.7.7 <2", "@payloadcms/db-postgres": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "@payloadcms/next": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "@payloadcms/ui": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "better-auth": ">=1.7.7 <2", "next": ">=16.4.5 <17", "payload": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "react": "~19.2.9 || ^19.3.1" }, "optionalPeers": ["@better-auth/api-key", "@better-auth/passkey", "@payloadcms/db-postgres", "@payloadcms/next", "next"] }, "sha512-zQGWmYGh3AFYEMdKGDi62V+k2PEojALje41/qQNH7dLRhRSKyCw3m6DTTiIaT3e0OUkaZTS/kPfM8SF9U815kw=="],
+    "@delmaredigital/payload-better-auth": ["@delmaredigital/payload-better-auth@0.41.1", "", { "dependencies": { "drizzle-orm": "0.45.2", "qrcode.react": "^4.2.0" }, "peerDependencies": { "@better-auth/api-key": ">=1.7.7 <2", "@better-auth/passkey": ">=1.7.7 <2", "@payloadcms/db-postgres": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "@payloadcms/next": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "@payloadcms/ui": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "better-auth": ">=1.7.7 <2", "next": ">=16.4.5 <17", "payload": ">=3.95.0 <4 || >=4.0.0-beta.15 <4.0.0-canary.0 || >=4.0.0-rc.0 <5", "react": "~19.2.9 || ^19.3.1" }, "optionalPeers": ["@better-auth/api-key", "@better-auth/passkey", "@payloadcms/db-postgres", "@payloadcms/next", "next"] }, "sha512-a8QpPPl8+jXp90Es0fuWkzmVDLuTECt6bu5L7HQXECYafSAbhNdNw6WWNQVQbBa+O4rj2qjlgOiKwWoB9qDCbQ=="],
 
     "@dnd-kit/accessibility": ["@dnd-kit/accessibility@3.1.1", "", { "dependencies": { "tslib": "^2.0.0" }, "peerDependencies": { "react": ">=16.8.0" } }, "sha512-2P+YgaXF+gRsIihwwY1gCsQSYnu9Zyj2py8kY5fFvUM1qm2WA2u639R6YNVfU4GWr+ZM5mqEsfHZZLoRONbemw=="],
 
